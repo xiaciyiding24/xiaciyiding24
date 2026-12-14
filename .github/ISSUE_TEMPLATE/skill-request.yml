@@ -1,0 +1,43 @@
+name: 新 Skill 需求 / Custom workflow request
+description: 告诉我们你想让 AI 帮你完成什么，或哪类 Skill 最适合你的场景。
+title: "[Skill 需求] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎！请用几句话说明你的输入和期望的输出。会公开显示在这里，**不要填写手机号、微信号、密码等隐私**。
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 你想解决什么场景？
+      description: 例如：每月给基金持仓做一次体检；把一场访谈整理成待办。
+      placeholder: 我现在的做法是……我希望 AI 能……
+    validations:
+      required: true
+  - type: textarea
+    id: input_data
+    attributes:
+      label: 你手头有什么输入？
+      description: 不需要上传真实敏感文件，只描述格式即可。
+      placeholder: 例如：一张持仓截图 / 一个 CSV / GitHub 仓库链接 / 腾讯会议转写
+  - type: textarea
+    id: expected_output
+    attributes:
+      label: 你希望得到什么结果？
+      placeholder: 报告、表格、待办清单、脚本，或者任何可验收的产出
+  - type: dropdown
+    id: usage
+    attributes:
+      label: 你打算怎么用？
+      options:
+        - 自己日常使用
+        - 团队 / 公司使用
+        - 想找作者咨询或定制
+        - 只是提个想法
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 确认
+      options:
+        - label: 我知道 Issue 是公开的，已移除任何隐私信息。
+          required: true
