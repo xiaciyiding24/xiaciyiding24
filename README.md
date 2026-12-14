@@ -2,9 +2,9 @@
 
 # 让 AI Agent 真正能干活
 
-**21 个实战型 Agent Skills · 开源 · 中文 / English · 功能配图 · Release ZIP**
+**24 个实战型 Agent Skills · 开源 · 中文 / English · 功能配图 · Release ZIP**
 
-[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-21-2ea44f?style=flat-square)](https://github.com/xiaciyiding24?tab=repositories) [![Docs](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%2F%20English-0969da?style=flat-square)](#english)
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-24-2ea44f?style=flat-square)](https://github.com/xiaciyiding24?tab=repositories) [![Docs](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%2F%20English-0969da?style=flat-square)](#english)
 
 金融投研 · 数据分析 · 内容增长 · 会议销售 · 办公效率
 
@@ -16,7 +16,7 @@
 
 ## 🚀 3 步开始
 
-1. **挑一个**：从下面的「先试这 3 个」开始，或按场景在全部 21 个里找。
+1. **挑一个**：从下面的「先试这 3 个」开始，或按场景在全部 24 个里找。
 2. **把仓库链接发给你的 Agent**：支持 <code>SKILL.md</code> 的客户端（Claude Code / Codex / WorkBuddy 等）读完就能开工。可以直接说：
 
    > 帮我安装这个 Skill：&lt;仓库链接&gt;。阅读 SKILL.md 后，帮我完成第一个任务。
@@ -63,12 +63,14 @@
 
 ---
 
-## 🗂 全部 21 个
+## 🗂 全部 24 个
 
 ### 01 · 投研与基金 · Research & Funds
 
 | 封面 | Skill | 它能帮你做什么 |
 | :---: | :--- | :--- |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/skill-my-fund-manager/main/assets/cover.png" width="220" alt="skill-my-fund-manager cover">](https://github.com/xiaciyiding24/skill-my-fund-manager) | **[skill-my-fund-manager](https://github.com/xiaciyiding24/skill-my-fund-manager)**<br><sub>My Fund Manager</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/skill-my-fund-manager/releases/latest/download/skill-my-fund-manager.zip) | 99 位经理画像，4,418 人公募索引。
+从季报、重仓到风格对比，把公开披露变成研究档案。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/fund-xray/main/assets/cover.png" width="220" alt="fund-xray cover">](https://github.com/xiaciyiding24/fund-xray) | **[fund-xray](https://github.com/xiaciyiding24/fund-xray)**<br><sub>Fund X-Ray Analyzer</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/fund-xray/releases/latest/download/fund-xray.zip) | 上传持仓，完成 360° 六维评分与红旗体检，拿到具体到动作与标的的调仓方案。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/fund-portfolio-checkup/main/assets/cover.png" width="220" alt="fund-portfolio-checkup cover">](https://github.com/xiaciyiding24/fund-portfolio-checkup) | **[fund-portfolio-checkup](https://github.com/xiaciyiding24/fund-portfolio-checkup)**<br><sub>Fund Portfolio Checkup</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/fund-portfolio-checkup/releases/latest/download/fund-portfolio-checkup.zip) | 集中度、穿透后股债暴露、基金间重仓重叠、主题集中、波动率与费率拖累，一次看全。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/index-advisor/main/assets/cover.png" width="220" alt="index-advisor cover">](https://github.com/xiaciyiding24/index-advisor) | **[index-advisor](https://github.com/xiaciyiding24/index-advisor)**<br><sub>Index Investment Quantitative Advisor</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/index-advisor/releases/latest/download/index-advisor.zip) | 264 个指数、1,644 只 ETF 与场外联接基金：估值分位、选基评分与核心卫星配置。 |
@@ -88,6 +90,8 @@
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/pr-geo-monitor/main/assets/cover.png" width="220" alt="pr-geo-monitor cover">](https://github.com/xiaciyiding24/pr-geo-monitor) | **[pr-geo-monitor](https://github.com/xiaciyiding24/pr-geo-monitor)**<br><sub>PR & GEO Monitor</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/pr-geo-monitor/releases/latest/download/pr-geo-monitor.zip) | 搜索收录、权威媒体、财经媒体与 AI 引用，多格式输入，一站式看全网扩散。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/viral-content-radar/main/assets/cover.png" width="220" alt="viral-content-radar cover">](https://github.com/xiaciyiding24/viral-content-radar) | **[viral-content-radar](https://github.com/xiaciyiding24/viral-content-radar)**<br><sub>Viral Content Radar</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/viral-content-radar/releases/latest/download/viral-content-radar.zip) | 13 个平台热点扫描 → 去重聚类 → 爆点拆解 → 逆向复刻 → 发布效果回填。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/wechat-analyzer/main/assets/cover.png" width="220" alt="wechat-analyzer cover">](https://github.com/xiaciyiding24/wechat-analyzer) | **[wechat-analyzer](https://github.com/xiaciyiding24/wechat-analyzer)**<br><sub>WeChat Analyzer</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/wechat-analyzer/releases/latest/download/wechat-analyzer.zip) | 完全本地运行：话题地图、人格与情感趋势、关系健康度、群聊结构与隐私扫描。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/fin-marketing-materials/main/assets/cover.png" width="220" alt="fin-marketing-materials cover">](https://github.com/xiaciyiding24/fin-marketing-materials) | **[fin-marketing-materials](https://github.com/xiaciyiding24/fin-marketing-materials)**<br><sub>Finance Marketing Materials Collector</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/fin-marketing-materials/releases/latest/download/fin-marketing-materials.zip) | 95 家机构、9 类来源，三维分类、去重与归档：产出 Word 报告 + ZIP 素材包，并同步至 10 类知识库目标。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/negative-sentiment-monitor/main/assets/cover.png" width="220" alt="negative-sentiment-monitor cover">](https://github.com/xiaciyiding24/negative-sentiment-monitor) | **[negative-sentiment-monitor](https://github.com/xiaciyiding24/negative-sentiment-monitor)**<br><sub>Negative Sentiment Monitor</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/negative-sentiment-monitor/releases/latest/download/negative-sentiment-monitor.zip) | 45 个采集位、4 条在线通道，252 个负面词与 25 条规则做本地筛查；溯源核实只给参考信号，投诉只出待审草稿，不自动提交。 |
 
 ### 03 · 会议、销售与组织 · Meetings & Teams
 
@@ -110,6 +114,7 @@
 
 ## 🧭 不知道怎么选？
 
+- **写金融营销 / 管负面舆情**：fin-marketing-materials（95 家机构素材归档 + Word/ZIP）、negative-sentiment-monitor（45 个采集位、4 条在线通道；投诉只出待审草稿）
 - **让钱更清楚**：fund-xray（组合体检 + 调仓）、report-analyst（财报解读）、stock-valuation-screener（估值扫描）
 - **找增长灵感**：viral-content-radar（爆款选题）、geo-content-publisher（GEO 投放）、pr-geo-monitor（公关收录）
 - **少开几个会**：tencent-meeting-followup（纪要→待办）、tencent-meeting-CRM（销售全流程）
@@ -122,7 +127,7 @@
 
 ## English
 
-**21 practical, open-source Agent Skills for finance, growth, meetings and productivity.**
+**24 practical, open-source Agent Skills for finance, growth, meetings and productivity.**
 
 Every skill is a self-contained folder with a <code>SKILL.md</code> playbook, a bilingual overview and a function-specific cover. Many work with no API key; Python or Node dependencies are listed in each repo.
 
