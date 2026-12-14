@@ -2,9 +2,9 @@
 
 # 让 AI Agent 真正能干活
 
-**24 个实战型 Agent Skills · 开源 · 中文 / English · 功能配图 · Release ZIP**
+**25 个实战型 Agent Skills · 开源 · 中文 / English · 功能配图 · Release ZIP**
 
-[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-24-2ea44f?style=flat-square)](https://github.com/xiaciyiding24?tab=repositories) [![Docs](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%2F%20English-0969da?style=flat-square)](#english)
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-25-2ea44f?style=flat-square)](https://github.com/xiaciyiding24?tab=repositories) [![Docs](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%2F%20English-0969da?style=flat-square)](#english)
 
 金融投研 · 数据分析 · 内容增长 · 会议销售 · 办公效率
 
@@ -16,7 +16,7 @@
 
 ## 🚀 3 步开始
 
-1. **挑一个**：从下面的「先试这 3 个」开始，或按场景在全部 24 个里找。
+1. **挑一个**：从下面的「先试这 3 个」开始，或按场景在全部 25 个里找。
 2. **把仓库链接发给你的 Agent**：支持 <code>SKILL.md</code> 的客户端（Claude Code / Codex / WorkBuddy 等）读完就能开工。可以直接说：
 
    > 帮我安装这个 Skill：&lt;仓库链接&gt;。阅读 SKILL.md 后，帮我完成第一个任务。
@@ -63,7 +63,7 @@
 
 ---
 
-## 🗂 全部 24 个
+## 🗂 全部 25 个
 
 ### 01 · 投研与基金 · Research & Funds
 
@@ -71,6 +71,8 @@
 | :---: | :--- | :--- |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/skill-my-fund-manager/main/assets/cover.png" width="220" alt="skill-my-fund-manager cover">](https://github.com/xiaciyiding24/skill-my-fund-manager) | **[skill-my-fund-manager](https://github.com/xiaciyiding24/skill-my-fund-manager)**<br><sub>My Fund Manager</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/skill-my-fund-manager/releases/latest/download/skill-my-fund-manager.zip) | 99 位经理画像，4,418 人公募索引。
 从季报、重仓到风格对比，把公开披露变成研究档案。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/licai-guardian/main/assets/cover.png" width="220" alt="licai-guardian cover">](https://github.com/xiaciyiding24/licai-guardian) | **[licai-guardian](https://github.com/xiaciyiding24/licai-guardian)**<br><sub>Licai Guardian</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/licai-guardian/releases/latest/download/licai-guardian.zip) | 买之前先查一查：扫 27 条话术红旗、查产品底细、算保险 IRR 与持仓体检。
+把「听起来很划算」变成有据可依的下一步。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/fund-xray/main/assets/cover.png" width="220" alt="fund-xray cover">](https://github.com/xiaciyiding24/fund-xray) | **[fund-xray](https://github.com/xiaciyiding24/fund-xray)**<br><sub>Fund X-Ray Analyzer</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/fund-xray/releases/latest/download/fund-xray.zip) | 上传持仓，完成 360° 六维评分与红旗体检，拿到具体到动作与标的的调仓方案。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/fund-portfolio-checkup/main/assets/cover.png" width="220" alt="fund-portfolio-checkup cover">](https://github.com/xiaciyiding24/fund-portfolio-checkup) | **[fund-portfolio-checkup](https://github.com/xiaciyiding24/fund-portfolio-checkup)**<br><sub>Fund Portfolio Checkup</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/fund-portfolio-checkup/releases/latest/download/fund-portfolio-checkup.zip) | 集中度、穿透后股债暴露、基金间重仓重叠、主题集中、波动率与费率拖累，一次看全。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/index-advisor/main/assets/cover.png" width="220" alt="index-advisor cover">](https://github.com/xiaciyiding24/index-advisor) | **[index-advisor](https://github.com/xiaciyiding24/index-advisor)**<br><sub>Index Investment Quantitative Advisor</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/index-advisor/releases/latest/download/index-advisor.zip) | 264 个指数、1,644 只 ETF 与场外联接基金：估值分位、选基评分与核心卫星配置。 |
@@ -115,6 +117,7 @@
 ## 🧭 不知道怎么选？
 
 - **写金融营销 / 管负面舆情**：fin-marketing-materials（95 家机构素材归档 + Word/ZIP）、negative-sentiment-monitor（45 个采集位、4 条在线通道；投诉只出待审草稿）
+- **买理财前先防坑**：licai-guardian（27 条话术红旗 + 产品 / 经理 / 真实收益体检 + 本地查验档案）
 - **让钱更清楚**：fund-xray（组合体检 + 调仓）、report-analyst（财报解读）、stock-valuation-screener（估值扫描）
 - **找增长灵感**：viral-content-radar（爆款选题）、geo-content-publisher（GEO 投放）、pr-geo-monitor（公关收录）
 - **少开几个会**：tencent-meeting-followup（纪要→待办）、tencent-meeting-CRM（销售全流程）
@@ -127,7 +130,7 @@
 
 ## English
 
-**24 practical, open-source Agent Skills for finance, growth, meetings and productivity.**
+**25 practical, open-source Agent Skills for investing, consumer-finance protection, growth, meetings and productivity.**
 
 Every skill is a self-contained folder with a <code>SKILL.md</code> playbook, a bilingual overview and a function-specific cover. Many work with no API key; Python or Node dependencies are listed in each repo.
 
@@ -145,5 +148,7 @@ Each repo opens with a **30-second quickstart**, a ready-to-copy first prompt an
 **Have a workflow in mind?** [Open a skill request](https://github.com/xiaciyiding24/xiaciyiding24/issues/new?template=skill-request.yml) with your input and expected output.
 
 **Featured picks**: [Fund X-Ray](https://github.com/xiaciyiding24/fund-xray) turns a fund portfolio into a 360° score, red-flag checks and rebalancing suggestions · [WeChat Analyzer](https://github.com/xiaciyiding24/wechat-analyzer) runs local conversation analytics with topic maps and relationship health · [Viral Content Radar](https://github.com/xiaciyiding24/viral-content-radar) scans 13 platforms over 7 time windows and turns trends into remixable formats.
+
+**New this week:** [Licai Guardian](https://github.com/xiaciyiding24/licai-guardian) scans 27 sales-talk red flags, checks products, managers, insurance IRR and portfolio risk, then logs a local verification record.
 
 Full descriptions and English README sections are in each repository.
