@@ -116,7 +116,7 @@
 - **保护隐私**：wechat-analyzer（聊天分析完全本地运行）
 - **只想先逛逛**：digital-human-handbook、workbuddy-handbook 都是纯文本知识库，零依赖、可离线。
 
-如果某个 Skill 帮你省了时间，点个 ⭐ Star 就是最好的支持；也欢迎提 Issue 或 PR。
+如果某个 Skill 帮你省了时间，点个 ⭐ Star 就是最好的支持。有想解决的场景？[提交一个 Skill 需求](https://github.com/xiaciyiding24/xiaciyiding24/issues/new?template=skill-request.yml)，说说你的输入和想要的输出。
 
 ---
 
@@ -136,6 +136,8 @@ Every skill is a self-contained folder with a <code>SKILL.md</code> playbook, a 
 3. **Manual install**: <code>git clone &lt;repo URL&gt;.git</code>, then put the folder containing <code>SKILL.md</code> into your agent’s skills directory.
 
 Each repo opens with a **30-second quickstart** and a ready-to-copy first prompt.
+
+**Have a workflow in mind?** [Open a skill request](https://github.com/xiaciyiding24/xiaciyiding24/issues/new?template=skill-request.yml) with your input and expected output.
 
 **Featured picks**: [Fund X-Ray](https://github.com/xiaciyiding24/fund-xray) turns a fund portfolio into a 360° score, red-flag checks and rebalancing suggestions · [WeChat Analyzer](https://github.com/xiaciyiding24/wechat-analyzer) runs local conversation analytics with topic maps and relationship health · [Viral Content Radar](https://github.com/xiaciyiding24/viral-content-radar) scans 13 platforms over 7 time windows and turns trends into remixable formats.
 
