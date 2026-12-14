@@ -1,0 +1,142 @@
+<div align="center">
+
+# 让 AI Agent 真正能干活
+
+**21 个实战型 Agent Skills · 开源 · 中文 / English · 全部带功能配图**
+
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-21-2ea44f?style=flat-square)](https://github.com/xiaciyiding24?tab=repositories) [![Docs](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%2F%20English-0969da?style=flat-square)](#english)
+
+金融投研 · 数据分析 · 内容增长 · 会议销售 · 办公效率
+
+</div>
+
+> 不是再收藏一堆提示词，而是把一套经过打磨的工作流交给 Agent 执行。
+
+---
+
+## 🚀 3 步开始
+
+1. **挑一个**：从下面的「先试这 3 个」开始，或按场景在全部 21 个里找。
+2. **把仓库链接发给你的 Agent**：支持 <code>SKILL.md</code> 的客户端（Claude Code / Codex / WorkBuddy 等）读完就能开工。可以直接说：
+
+   > 帮我安装这个 Skill：&lt;仓库链接&gt;。阅读 SKILL.md 后，帮我完成第一个任务。
+
+3. **或手动安装**：<code>git clone &lt;仓库链接&gt;.git</code>，再把包含 <code>SKILL.md</code> 的目录放进你的 Agent Skills 目录。
+
+每个仓库的顶部都有一段 **「⚡ 30 秒上手」**，内含可直接复制的首个任务提示；需要 Python / Node 的项目也标明了环境。
+
+---
+
+## ✨ 先试这 3 个
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/xiaciyiding24/fund-xray"><img src="https://raw.githubusercontent.com/xiaciyiding24/fund-xray/main/assets/cover.png" width="360" alt="Fund X-Ray Analyzer"></a>
+
+<h3><a href="https://github.com/xiaciyiding24/fund-xray">Fund X-Ray Analyzer</a></h3>
+
+<p>上传你的基金持仓（截图、CSV、Excel、PDF 均可），拿到 360° 六维评分、8 类红旗和具体到标的的调仓建议。</p>
+
+<p><a href="https://github.com/xiaciyiding24/fund-xray"><strong>查看介绍并安装 →</strong></a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/xiaciyiding24/wechat-analyzer"><img src="https://raw.githubusercontent.com/xiaciyiding24/wechat-analyzer/main/assets/cover.png" width="360" alt="WeChat Analyzer"></a>
+
+<h3><a href="https://github.com/xiaciyiding24/wechat-analyzer">WeChat Analyzer</a></h3>
+
+<p>完全本地运行：把聊天记录变成话题地图、情感趋势、关系健康度和群聊结构，数据不上传。</p>
+
+<p><a href="https://github.com/xiaciyiding24/wechat-analyzer"><strong>查看介绍并安装 →</strong></a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/xiaciyiding24/viral-content-radar"><img src="https://raw.githubusercontent.com/xiaciyiding24/viral-content-radar/main/assets/cover.png" width="360" alt="Viral Content Radar"></a>
+
+<h3><a href="https://github.com/xiaciyiding24/viral-content-radar">Viral Content Radar</a></h3>
+
+<p>扫描 13 个平台、7 个时间窗的热点，去重聚类、拆解爆点，再反推可复刻的选题和模板。</p>
+
+<p><a href="https://github.com/xiaciyiding24/viral-content-radar"><strong>查看介绍并安装 →</strong></a></p>
+</td>
+</tr>
+</table>
+
+---
+
+## 🗂 全部 21 个
+
+### 01 · 投研与基金 · Research & Funds
+
+| 封面 | Skill | 它能帮你做什么 |
+| :---: | :--- | :--- |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/fund-xray/main/assets/cover.png" width="220" alt="fund-xray cover">](https://github.com/xiaciyiding24/fund-xray) | **[fund-xray](https://github.com/xiaciyiding24/fund-xray)**<br><sub>Fund X-Ray Analyzer</sub> | 上传持仓，完成 360° 六维评分与红旗体检，拿到具体到动作与标的的调仓方案。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/fund-portfolio-checkup/main/assets/cover.png" width="220" alt="fund-portfolio-checkup cover">](https://github.com/xiaciyiding24/fund-portfolio-checkup) | **[fund-portfolio-checkup](https://github.com/xiaciyiding24/fund-portfolio-checkup)**<br><sub>Fund Portfolio Checkup</sub> | 集中度、穿透后股债暴露、基金间重仓重叠、主题集中、波动率与费率拖累，一次看全。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/index-advisor/main/assets/cover.png" width="220" alt="index-advisor cover">](https://github.com/xiaciyiding24/index-advisor) | **[index-advisor](https://github.com/xiaciyiding24/index-advisor)**<br><sub>Index Investment Quantitative Advisor</sub> | 264 个指数、1,644 只 ETF 与场外联接基金：估值分位、选基评分与核心卫星配置。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/stock-researcher/main/assets/cover.png" width="220" alt="stock-researcher cover">](https://github.com/xiaciyiding24/stock-researcher) | **[stock-researcher](https://github.com/xiaciyiding24/stock-researcher)**<br><sub>Global Stock Researcher</sub> | A 股、港美股、基金、ETF、期货与黄金：多源数据、概率预测、证据链可追溯。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/stock-valuation-screener/main/assets/cover.png" width="220" alt="stock-valuation-screener cover">](https://github.com/xiaciyiding24/stock-valuation-screener) | **[stock-valuation-screener](https://github.com/xiaciyiding24/stock-valuation-screener)**<br><sub>A-Share Valuation Screener</sub> | 六类估值偏离维度扫描全市场，生成四件套研报，并形成命中跟踪与知识回写闭环。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/gold-advisor/main/assets/cover.png" width="220" alt="gold-advisor cover">](https://github.com/xiaciyiding24/gold-advisor) | **[gold-advisor](https://github.com/xiaciyiding24/gold-advisor)**<br><sub>Gold Advisor</sub> | 多资产 × 多周期，八类因子与四模型集成，输出概率区间、目标价与可追溯回测。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/report-analyst/main/assets/cover.png" width="220" alt="report-analyst cover">](https://github.com/xiaciyiding24/report-analyst) | **[report-analyst](https://github.com/xiaciyiding24/report-analyst)**<br><sub>Listed Company Report Analyst</sub> | 自动取财报 → 纵横对比 → 五维评分 → 红旗体检，一键导出六种格式研究报告。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/skill-ssq-predictor/main/assets/cover.png" width="220" alt="skill-ssq-predictor cover">](https://github.com/xiaciyiding24/skill-ssq-predictor) | **[skill-ssq-predictor](https://github.com/xiaciyiding24/skill-ssq-predictor)**<br><sub>SSQ Predictor · 12-Model Ensemble</sub> | 12 种数学模型加权集成，逐模型解释、回测与自我迭代。仅供数学研究与娱乐。 |
+
+### 02 · 金融数据与增长 · Data & Growth
+
+| 封面 | Skill | 它能帮你做什么 |
+| :---: | :--- | :--- |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/cn-financial-scraper/main/assets/cover.png" width="220" alt="cn-financial-scraper cover">](https://github.com/xiaciyiding24/cn-financial-scraper) | **[cn-financial-scraper](https://github.com/xiaciyiding24/cn-financial-scraper)**<br><sub>China Financial Scraper & Analytics</sub> | 2,334 家金融机构、媒体舆情、A 股公告研报与多源行情，全部汇入 115 个 MCP 工具。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/app-home-monitor/main/assets/cover.png" width="220" alt="app-home-monitor cover">](https://github.com/xiaciyiding24/app-home-monitor) | **[app-home-monitor](https://github.com/xiaciyiding24/app-home-monitor)**<br><sub>Finance Ad & Announcement Monitor</sub> | 272 个公开数据源，轮播逐帧 OCR、情感趋势与跨机构广告对比，一份报告看清竞品动作。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/geo-content-publisher/main/assets/cover.png" width="220" alt="geo-content-publisher cover">](https://github.com/xiaciyiding24/geo-content-publisher) | **[geo-content-publisher](https://github.com/xiaciyiding24/geo-content-publisher)**<br><sub>GEO Content Publisher & Optimizer</sub> | 25 个内容平台智能选台，A/B 轮投、UTM 追踪、AI 引用探针与 KPI 闭环。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/pr-geo-monitor/main/assets/cover.png" width="220" alt="pr-geo-monitor cover">](https://github.com/xiaciyiding24/pr-geo-monitor) | **[pr-geo-monitor](https://github.com/xiaciyiding24/pr-geo-monitor)**<br><sub>PR & GEO Monitor</sub> | 搜索收录、权威媒体、财经媒体与 AI 引用，多格式输入，一站式看全网扩散。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/viral-content-radar/main/assets/cover.png" width="220" alt="viral-content-radar cover">](https://github.com/xiaciyiding24/viral-content-radar) | **[viral-content-radar](https://github.com/xiaciyiding24/viral-content-radar)**<br><sub>Viral Content Radar</sub> | 13 个平台热点扫描 → 去重聚类 → 爆点拆解 → 逆向复刻 → 发布效果回填。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/wechat-analyzer/main/assets/cover.png" width="220" alt="wechat-analyzer cover">](https://github.com/xiaciyiding24/wechat-analyzer) | **[wechat-analyzer](https://github.com/xiaciyiding24/wechat-analyzer)**<br><sub>WeChat Analyzer</sub> | 完全本地运行：话题地图、人格与情感趋势、关系健康度、群聊结构与隐私扫描。 |
+
+### 03 · 会议、销售与组织 · Meetings & Teams
+
+| 封面 | Skill | 它能帮你做什么 |
+| :---: | :--- | :--- |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/tencent-meeting-CRM/main/assets/cover.png" width="220" alt="tencent-meeting-CRM cover">](https://github.com/xiaciyiding24/tencent-meeting-CRM) | **[tencent-meeting-CRM](https://github.com/xiaciyiding24/tencent-meeting-CRM)**<br><sub>CRM Sales Support</sub> | 客户档案、销售日历、会中应答提示卡、客户材料与成交看板，贯穿销售全流程。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/tencent-meeting-followup/main/assets/cover.png" width="220" alt="tencent-meeting-followup cover">](https://github.com/xiaciyiding24/tencent-meeting-followup) | **[tencent-meeting-followup](https://github.com/xiaciyiding24/tencent-meeting-followup)**<br><sub>Tencent Meeting Follow-up</sub> | 需求采集 → 会议转录 → 智能纪要 → 跟进督办 → 交付审核，一条流程管到底。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/mid-leader-assistant/main/assets/cover.png" width="220" alt="mid-leader-assistant cover">](https://github.com/xiaciyiding24/mid-leader-assistant) | **[mid-leader-assistant](https://github.com/xiaciyiding24/mid-leader-assistant)**<br><sub>Mid-Leader Assistant</sub> | 日志、任务、OKR、绩效、汇报与腾讯会议全流程，让团队管理有章可循。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/announcement-skill/main/assets/cover.png" width="220" alt="announcement-skill cover">](https://github.com/xiaciyiding24/announcement-skill) | **[announcement-skill](https://github.com/xiaciyiding24/announcement-skill)**<br><sub>Announcement & Contract Generator</sub> | 93 套公告模板 × 25 类机构，三引擎确定性合规审核，逐条给出合同修改依据。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/heshen-chief-secretary/main/assets/cover.png" width="220" alt="heshen-chief-secretary cover">](https://github.com/xiaciyiding24/heshen-chief-secretary) | **[heshen-chief-secretary](https://github.com/xiaciyiding24/heshen-chief-secretary)**<br><sub>Heshen · Chief Secretary & Mastermind</sub> | 公文、会议、财税、招投标、团队协作到生活顾问，一位懂分寸的资深幕僚。 |
+
+### 04 · 知识与内容生产 · Knowledge & Playbooks
+
+| 封面 | Skill | 它能帮你做什么 |
+| :---: | :--- | :--- |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/digital-human-handbook/main/assets/cover.png" width="220" alt="digital-human-handbook cover">](https://github.com/xiaciyiding24/digital-human-handbook) | **[digital-human-handbook](https://github.com/xiaciyiding24/digital-human-handbook)**<br><sub>Digital Human Video & Livestream Handbook</sub> | 13 章生产知识库：技术选型、形象与声音克隆、六条生产线、直播架构与合规。 |
+| [<img src="https://raw.githubusercontent.com/xiaciyiding24/workbuddy-handbook/main/assets/cover.png" width="220" alt="workbuddy-handbook cover">](https://github.com/xiaciyiding24/workbuddy-handbook) | **[workbuddy-handbook](https://github.com/xiaciyiding24/workbuddy-handbook)**<br><sub>WorkBuddy Handbook Assistant</sub> | 289 页操作手册变成可按章检索的知识库：精确操作路径、提示词与验收清单。 |
+
+---
+
+## 🧭 不知道怎么选？
+
+- **让钱更清楚**：fund-xray（组合体检 + 调仓）、report-analyst（财报解读）、stock-valuation-screener（估值扫描）
+- **找增长灵感**：viral-content-radar（爆款选题）、geo-content-publisher（GEO 投放）、pr-geo-monitor（公关收录）
+- **少开几个会**：tencent-meeting-followup（纪要→待办）、tencent-meeting-CRM（销售全流程）
+- **保护隐私**：wechat-analyzer（聊天分析完全本地运行）
+- **只想先逛逛**：digital-human-handbook、workbuddy-handbook 都是纯文本知识库，零依赖、可离线。
+
+如果某个 Skill 帮你省了时间，点个 ⭐ Star 就是最好的支持；也欢迎提 Issue 或 PR。
+
+---
+
+## English
+
+**21 practical, open-source Agent Skills for finance, growth, meetings and productivity.**
+
+Every skill is a self-contained folder with a <code>SKILL.md</code> playbook, a bilingual overview and a function-specific cover. Many work with no API key; Python or Node dependencies are listed in each repo.
+
+### Quick start
+
+1. **Pick a skill** below, or start with one of the three featured picks above.
+2. **Send its GitHub URL to your agent** (Claude Code, Codex, WorkBuddy or any <code>SKILL.md</code>-compatible client) and say:
+
+   > Install this skill: &lt;repo URL&gt;. Read SKILL.md and help me with my first task.
+
+3. **Manual install**: <code>git clone &lt;repo URL&gt;.git</code>, then put the folder containing <code>SKILL.md</code> into your agent’s skills directory.
+
+Each repo opens with a **30-second quickstart** and a ready-to-copy first prompt.
+
+**Featured picks**: [Fund X-Ray](https://github.com/xiaciyiding24/fund-xray) turns a fund portfolio into a 360° score, red-flag checks and rebalancing suggestions · [WeChat Analyzer](https://github.com/xiaciyiding24/wechat-analyzer) runs local conversation analytics with topic maps and relationship health · [Viral Content Radar](https://github.com/xiaciyiding24/viral-content-radar) scans 13 platforms over 7 time windows and turns trends into remixable formats.
+
+Full descriptions and English README sections are in each repository.
