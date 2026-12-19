@@ -12,7 +12,7 @@
 
 > 不是再收藏一堆提示词，而是把一套经过打磨的工作流交给 Agent 执行。
 
-**[⬇ 挑一个开始下载](#skills) · [⭐ Star 支持开源](https://github.com/xiaciyiding24/xiaciyiding24/stargazers) · [Follow @xiaciyiding24](https://github.com/xiaciyiding24/xiaciyiding24)**
+**[⬇ 挑一个开始下载](#skills) · [⭐ Star 支持开源](https://github.com/xiaciyiding24/xiaciyiding24/stargazers) · [Follow @xiaciyiding24](https://github.com/xiaciyiding24)**
 
 ---
 
