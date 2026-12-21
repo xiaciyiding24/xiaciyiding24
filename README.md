@@ -1,18 +1,24 @@
 <div align="center">
 
-# 让 AI Agent 真正能干活
+# 下次一定24 · Agent Skills
 
-**29 个实战型 Agent Skills · 开源免费 · 中文 / English · 功能配图 · Release ZIP**
+**让 AI Agent 真正能干活 / Make AI Agents Actually Useful**
 
-[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-29-2ea44f?style=flat-square)](https://github.com/xiaciyiding24?tab=repositories) [![Docs](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%2F%20English-0969da?style=flat-square)](#english)
+**29 个实战型 Agent Skills · 29 practical open-source skills · 中文 / English · Release ZIP**
 
-金融投研 · 理财避坑 · 求职招聘 · 数据增长 · 会议销售 · 内容生产 · 办公效率
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-29-2ea44f?style=flat-square)](https://github.com/xiaciyiding24?tab=repositories) [![Bilingual Docs](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%2F%20English-0969da?style=flat-square)](#english) [![MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](https://github.com/xiaciyiding24/xiaciyiding24/blob/main/LICENSE)
+
+金融投研 · 理财防坑 · 求职招聘 · 数据增长 · 会议销售 · 内容生产 · 办公效率
+
+**Research & finance · Career & hiring · Growth & content · Meetings · Productivity**
 
 </div>
 
-> 不是再收藏一堆提示词，而是把一套经过打磨的工作流交给 Agent 执行。
+> **定位 / Position**：把经过验证的任务流程、数据口径和安全边界交给 Agent 执行；每个仓库都提供 `SKILL.md`、双语说明、30 秒上手和 Release ZIP。
+>
+> Turn proven workflows, data definitions and safety boundaries into reusable Agent skills. Every repository ships `SKILL.md`, bilingual documentation, a 30-second quickstart and a Release ZIP.
 
-**[⬇ 挑一个开始下载](#skills) · [⭐ Star 支持开源](https://github.com/xiaciyiding24/xiaciyiding24/stargazers) · [Follow @xiaciyiding24](https://github.com/xiaciyiding24)**
+**[⬇ 挑一个开始下载 / Choose a skill](#skills) · [⭐ Star 支持开源 / Star the hub](https://github.com/xiaciyiding24/xiaciyiding24/stargazers) · [Follow @xiaciyiding24](https://github.com/xiaciyiding24)**
 
 ---
 
