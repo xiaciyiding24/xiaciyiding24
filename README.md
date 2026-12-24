@@ -29,7 +29,7 @@
 
    > 帮我安装这个 Skill：&lt;仓库链接&gt;。阅读 SKILL.md 后，帮我完成第一个任务。
 
-3. **下载 ZIP 或手动安装**：每个仓库的 Release 都有 <code>&lt;repo&gt;.zip</code>；也可以 <code>git clone &lt;仓库链接&gt;.git</code>，再把包含 <code>SKILL.md</code> 的目录放进你的 Agent Skills 目录。
+3. **一条命令安装（推荐）**：在终端运行 <code>npx skills@latest add xiaciyiding24/&lt;仓库名&gt;</code>（例如 <code>npx skills@latest add xiaciyiding24/fund-xray</code>），skills CLI 会自动识别并安装。也可以**下载 ZIP 或手动安装**：每个仓库的 Release 都有 <code>&lt;repo&gt;.zip</code>；或者 <code>git clone &lt;仓库链接&gt;.git</code>，再把包含 <code>SKILL.md</code> 的目录放进你的 Agent Skills 目录。
 
 每个仓库的顶部都有 **「⚡ 30 秒上手」** 和一个 **⬇ Download ZIP** 按钮，内含可直接复制的首个任务提示；需要 Python / Node 的项目也标明了环境。
 
