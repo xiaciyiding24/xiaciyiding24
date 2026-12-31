@@ -4,9 +4,9 @@
 
 **让 AI Agent 真正能干活 / Make AI Agents Actually Useful**
 
-**29 个实战型 Agent Skills · 29 practical open-source skills · 中文 / English · Release ZIP**
+**30 个实战型 Agent Skills · 30 practical open-source skills · 中文 / English · Release ZIP**
 
-[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-29-2ea44f?style=flat-square)](https://github.com/xiaciyiding24?tab=repositories) [![Bilingual Docs](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%2F%20English-0969da?style=flat-square)](#english) [![MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](https://github.com/xiaciyiding24/xiaciyiding24/blob/main/LICENSE)
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-30-2ea44f?style=flat-square)](https://github.com/xiaciyiding24?tab=repositories) [![Bilingual Docs](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%2F%20English-0969da?style=flat-square)](#english) [![MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](https://github.com/xiaciyiding24/xiaciyiding24/blob/main/LICENSE)
 
 金融投研 · 理财防坑 · 求职招聘 · 数据增长 · 会议销售 · 内容生产 · 办公效率
 
@@ -24,7 +24,7 @@
 
 ## 🚀 3 步开始
 
-1. **挑一个**：从下面的「先试这 3 个」开始，或按场景在全部 29 个里找。
+1. **挑一个**：从下面的「先试这 3 个」开始，或按场景在全部 30 个里找。
 2. **把仓库链接发给你的 Agent**：支持 <code>SKILL.md</code> 的客户端（Claude Code / Codex / WorkBuddy 等）读完就能开工。可以直接说：
 
    > 帮我安装这个 Skill：&lt;仓库链接&gt;。阅读 SKILL.md 后，帮我完成第一个任务。
@@ -71,13 +71,13 @@
 </tr>
 </table>
 
-**🆕 求职与招聘新上线**：[Job Hunter](https://github.com/xiaciyiding24/job-hunter) 9 步求职全流程 · [Employer Vetting](https://github.com/xiaciyiding24/employer-vetting) 13 项 Offer 尽调 · [Tencent Meeting HR Interview](https://github.com/xiaciyiding24/tencent-meeting-hr-interview) 七阶段面试与多人评分。<br>**🆕 内容采集**：[WeChat Article Scraper](https://github.com/xiaciyiding24/wechat-article-scraper) 公众号图文采集，4 种格式导出，同步 IMA / Dify / Obsidian。
+**🆕 求职与招聘新上线**：[Job Hunter](https://github.com/xiaciyiding24/job-hunter) 9 步求职全流程 · [Employer Vetting](https://github.com/xiaciyiding24/employer-vetting) 13 项 Offer 尽调 · [Tencent Meeting HR Interview](https://github.com/xiaciyiding24/tencent-meeting-hr-interview) 七阶段面试与多人评分。<br>**🆕 内容采集**：[WeChat Article Scraper](https://github.com/xiaciyiding24/wechat-article-scraper) 公众号图文采集，4 种格式导出，同步 IMA / Dify / Obsidian。<br>**基金研究与组合**：[Fund Advisor](https://github.com/xiaciyiding24/fund-advisor) 本地优先，覆盖持仓、产品与经理研究、组合配置/穿透、季度复盘与回测，含 86 个 MCP 工具。
 
 ---
 
 <a id="skills"></a>
 
-## 🗂 全部 29 个
+## 🗂 全部 30 个
 
 ### 01 · 投研与理财 · Research & Consumer Finance
 
@@ -88,6 +88,7 @@
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/fund-xray/main/assets/cover.png" width="220" alt="fund-xray cover">](https://github.com/xiaciyiding24/fund-xray) | **[fund-xray](https://github.com/xiaciyiding24/fund-xray)**<br><sub>Fund X-Ray Analyzer</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/fund-xray/releases/latest/download/fund-xray.zip) · [⭐ Star](https://github.com/xiaciyiding24/fund-xray/stargazers) | 上传持仓，完成 360° 六维评分与红旗体检，拿到具体到动作与标的的调仓方案。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/fund-portfolio-checkup/main/assets/cover.png" width="220" alt="fund-portfolio-checkup cover">](https://github.com/xiaciyiding24/fund-portfolio-checkup) | **[fund-portfolio-checkup](https://github.com/xiaciyiding24/fund-portfolio-checkup)**<br><sub>Fund Portfolio Checkup</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/fund-portfolio-checkup/releases/latest/download/fund-portfolio-checkup.zip) · [⭐ Star](https://github.com/xiaciyiding24/fund-portfolio-checkup/stargazers) | 集中度、穿透后股债暴露、基金间重仓重叠、主题集中、波动率与费率拖累，一次看全。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/index-advisor/main/assets/cover.png" width="220" alt="index-advisor cover">](https://github.com/xiaciyiding24/index-advisor) | **[index-advisor](https://github.com/xiaciyiding24/index-advisor)**<br><sub>Index Investment Quantitative Advisor</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/index-advisor/releases/latest/download/index-advisor.zip) · [⭐ Star](https://github.com/xiaciyiding24/index-advisor/stargazers) | 264 个指数、1,644 只 ETF 与场外联接基金：估值分位、选基评分与核心卫星配置。 |
+| [基金顾问](https://github.com/xiaciyiding24/fund-advisor) | **[fund-advisor](https://github.com/xiaciyiding24/fund-advisor)**<br><sub>Fund Advisor</sub><br>[Download ZIP](https://github.com/xiaciyiding24/fund-advisor/releases/latest/download/fund-advisor.zip) · [Star](https://github.com/xiaciyiding24/fund-advisor/stargazers) | 本地优先的基金研究与组合管理：持仓、产品与经理研究，季度复盘，组合配置/穿透、回测与报告；86 个 MCP 工具，核心基于 Python 标准库。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/stock-researcher/main/assets/cover.png" width="220" alt="stock-researcher cover">](https://github.com/xiaciyiding24/stock-researcher) | **[stock-researcher](https://github.com/xiaciyiding24/stock-researcher)**<br><sub>Global Stock Researcher</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/stock-researcher/releases/latest/download/stock-researcher.zip) · [⭐ Star](https://github.com/xiaciyiding24/stock-researcher/stargazers) | A 股、港美股、基金、ETF、期货与黄金：多源数据、概率预测、证据链可追溯。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/stock-valuation-screener/main/assets/cover.png" width="220" alt="stock-valuation-screener cover">](https://github.com/xiaciyiding24/stock-valuation-screener) | **[stock-valuation-screener](https://github.com/xiaciyiding24/stock-valuation-screener)**<br><sub>A-Share Valuation Screener</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/stock-valuation-screener/releases/latest/download/stock-valuation-screener.zip) · [⭐ Star](https://github.com/xiaciyiding24/stock-valuation-screener/stargazers) | 六类估值偏离维度扫描全市场，生成四件套研报，并形成命中跟踪与知识回写闭环。 |
 | [<img src="https://raw.githubusercontent.com/xiaciyiding24/gold-advisor/main/assets/cover.png" width="220" alt="gold-advisor cover">](https://github.com/xiaciyiding24/gold-advisor) | **[gold-advisor](https://github.com/xiaciyiding24/gold-advisor)**<br><sub>Gold Advisor</sub><br>[⬇ 下载 ZIP](https://github.com/xiaciyiding24/gold-advisor/releases/latest/download/gold-advisor.zip) · [⭐ Star](https://github.com/xiaciyiding24/gold-advisor/stargazers) | 多资产 × 多周期，八类因子与四模型集成，输出概率区间、目标价与可追溯回测。 |
@@ -150,7 +151,7 @@
 
 ## ⭐ 支持这个开源项目
 
-- **点 Star**：如果某个 Skill 帮你省了时间，请给对应仓库一个 **Star**；也可以先给[这个总入口](https://github.com/xiaciyiding24/xiaciyiding24/stargazers)点星，让更多需要它的人看到这 29 个 Skills。
+- **点 Star**：如果某个 Skill 帮你省了时间，请给对应仓库一个 **Star**；也可以先给[这个总入口](https://github.com/xiaciyiding24/xiaciyiding24/stargazers)点星，让更多需要它的人看到这 30 个 Skills。
 - **Follow / Watch**：[Follow @xiaciyiding24](https://github.com/xiaciyiding24) 接收新 Skill 上线；点本仓库右上角 **Watch → Releases only** 跟进更新。
 - **提需求**：[提交一个 Skill 需求](https://github.com/xiaciyiding24/xiaciyiding24/issues/new?template=skill-request.yml)，说说你的输入和想要的输出。
 
@@ -158,7 +159,7 @@
 
 ## English
 
-**29 practical, open-source Agent Skills for investing, consumer-finance protection, careers, hiring, growth, meetings and productivity.**
+**30 practical, open-source Agent Skills for investing, consumer-finance protection, careers, hiring, growth, meetings and productivity.**
 
 Every skill is a self-contained folder with a <code>SKILL.md</code> playbook, a bilingual overview and a function-specific cover. Many work with no API key; Python or Node dependencies are listed in each repo.
 
@@ -179,7 +180,7 @@ Each repo opens with a **30-second quickstart**, a ready-to-copy first prompt an
 
 **Featured picks**: [Fund X-Ray](https://github.com/xiaciyiding24/fund-xray) turns a fund portfolio into a 360° score, red-flag checks and rebalancing suggestions · [WeChat Analyzer](https://github.com/xiaciyiding24/wechat-analyzer) runs local conversation analytics with topic maps and relationship health · [Viral Content Radar](https://github.com/xiaciyiding24/viral-content-radar) scans 13 platforms over 7 time windows and turns trends into remixable formats.
 
-**New in this release:** [Licai Guardian](https://github.com/xiaciyiding24/licai-guardian) scans 27 sales-talk red flags and logs a local verification record · [Job Hunter](https://github.com/xiaciyiding24/job-hunter) maps a 9-step search pipeline · [Employer Vetting](https://github.com/xiaciyiding24/employer-vetting) runs 13-dimension Offer due diligence with evidence grades · [Tencent Meeting HR Interview](https://github.com/xiaciyiding24/tencent-meeting-hr-interview) orchestrates a 7-stage hiring loop · [WeChat Article Scraper](https://github.com/xiaciyiding24/wechat-article-scraper) exports official-account articles to 4 formats and syncs IMA / Dify / Obsidian.
+**New in this release:** [Licai Guardian](https://github.com/xiaciyiding24/licai-guardian) scans 27 sales-talk red flags and logs a local verification record · [Job Hunter](https://github.com/xiaciyiding24/job-hunter) maps a 9-step search pipeline · [Employer Vetting](https://github.com/xiaciyiding24/employer-vetting) runs 13-dimension Offer due diligence with evidence grades · [Tencent Meeting HR Interview](https://github.com/xiaciyiding24/tencent-meeting-hr-interview) orchestrates a 7-stage hiring loop · [WeChat Article Scraper](https://github.com/xiaciyiding24/wechat-article-scraper) exports official-account articles to 4 formats and syncs IMA / Dify / Obsidian. · [Fund Advisor](https://github.com/xiaciyiding24/fund-advisor) adds local-first portfolio research, allocation, quarterly review and backtesting with 86 MCP tools.
 
 Full descriptions and English README sections are in each repository.
 
